@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+:root {
+  --background: aqua;
+  --foreground: #171717;
+}
+
+body {
+  background-color: aqua;
+}
